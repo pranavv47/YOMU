@@ -1,0 +1,11 @@
+/*
+ * Licensed brand fonts. Loaded only when BRAND_FONTS=1 (see app/layout.tsx).
+ * Put these files in this folder after buying web licences (names can differ: edit the url()s):
+ *   StoneSerif-Medium.woff2, StoneSerif-Semibold.woff2            (Stone: headings)
+ *   AkzidenzGrotesk-Medium.woff2, AkzidenzGrotesk-Bold.woff2      (Akzidenz-Grotesk: subheadings, buttons, labels)
+ * Check the licence allows web use (self-hosting on your domain) and the expected page views.
+ */
+@font-face { font-family: "Yomu Stone"; src: url("/fonts/StoneSerif-Medium.woff2") format("woff2"); font-weight: 500; font-style: normal; font-display: swap; }
+@font-face { font-family: "Yomu Stone"; src: url("/fonts/StoneSerif-Semibold.woff2") format("woff2"); font-weight: 600; font-style: normal; font-display: swap; }
+@font-face { font-family: "Yomu Akzidenz"; src: url("/fonts/AkzidenzGrotesk-Medium.woff2") format("woff2"); font-weight: 400 600; font-style: normal; font-display: swap; }
+@font-face { font-family: "Yomu Akzidenz"; src: url("/fonts/AkzidenzGrotesk-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }

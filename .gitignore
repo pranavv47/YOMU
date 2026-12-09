@@ -1,0 +1,10 @@
+node_modules
+.next
+out
+.env*.local
+.env
+*.tsbuildinfo
+.vercel
+.DS_Store
+# copied from pdfjs-dist after npm install
+public/pdf.worker.min.mjs
